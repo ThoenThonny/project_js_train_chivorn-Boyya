@@ -1,0 +1,56 @@
+body {
+      background: #f8f9fa;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center center/cover;
+      height: 400px;
+      position: relative;
+      color: white;
+    }
+    .hero-overlay {
+      background: rgba(0,0,0,0.5);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .btn-warning {
+      background-color: #ffc107;
+      border: none;
+    }
+    .card img {
+      height: 180px;
+      object-fit: cover;
+    }
+    footer {
+      background: #212529;
+      color: white;
+      padding: 40px 0;
+    }
+    #crat-count{
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background: red;
+        color: white;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 50%;
+    }
+
+    .offcanvas-body {
+  background: #f8f9fa;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card img {
+  border-radius: 10px;
+}
